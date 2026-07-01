@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0637/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0637/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說息除賊難陀羅尼經
+  identifiers:
+    krp: KR6j0637
+    cbeta: T21n1405
+    cbeta_old_id: T21n1405
+    authorityid: CA0003527
+    json_key: T1405
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1405.xml
+    old_id: T21n1405
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0637_000-T.yaml, hash: 'sha256:def9ffd1ac97b6da2845a0449ff03ef703590e2692f085aebea4564cdfbd3091'}
+  - {seq: 1, filename: KR6j0637_001-T.yaml, hash: 'sha256:067288234e1abfe28e070d7495f754081c75f2b90edf2615c8bbfde9b1c1a8f2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0637_000-T.markers.yaml, hash: 'sha256:c5e1666026084a616e8dc71d344a4520ed86cfa7a3d2fd5e7bb23ca5dfe85a68'}
+  - {seq: 1, role: markers, filename: assets/KR6j0637_001-T.markers.yaml, hash: 'sha256:dfd4b2cebebd40e97820601cb10c30930a81f21d827766b0f85acf54bd4f952a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0637_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 398
+  label: 佛說息除賊難陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:b79b37b723f635f1af9348f582b04faaa7d16acc0aa8be189f4c86983f203fef
