@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0637_000.yaml, hash: 'sha256:def9ffd1ac97b6da2845a0449ff03ef703590e2692f085aebea4564cdfbd3091'}
-  - {seq: 1, filename: KR6j0637_001.yaml, hash: 'sha256:66f0ff924e733ec85faded599650fad090a9d3640cb191c76e64cd89fb9f8736'}
+  - {seq: 1, filename: KR6j0637_001.yaml, hash: 'sha256:067288234e1abfe28e070d7495f754081c75f2b90edf2615c8bbfde9b1c1a8f2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0637_001.markers.yaml, hash: 'sha256:35d27e4286683b81ddd245d7a843a1c073ca2d040a7741f1946f6268cd269918'}
+  - {seq: 0, role: markers, filename: assets/KR6j0637_000.markers.yaml, hash: 'sha256:1898da5757dfb6cf5bc321d256174b9347161c7e164a49b488a6c326faf97e27'}
+  - {seq: 1, role: markers, filename: assets/KR6j0637_001.markers.yaml, hash: 'sha256:bbd0b8a8dd317d38e6f30ee66b95cf54a43a7e9d057e13057d6ae4a10251c9a3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說息除賊難陀羅尼經
   type: juan
   level: 1
-hash: sha256:f5370e6752d7ff5e7b139b473210d92494cf0c2a61f80d0a9500909f37cf180c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:15fe58f8394e2a93ca9aa972670fda6a0dc792204c9b56122f2d1498357f7775
