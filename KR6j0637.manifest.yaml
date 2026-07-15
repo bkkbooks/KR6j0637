@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0637/v1
 canonical_location: https://kanripo.org/bkk/KR6j0637/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說息除賊難陀羅尼經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0637_000.yaml, hash: 'sha256:def9ffd1ac97b6da2845a0449ff03ef703590e2692f085aebea4564cdfbd3091'}
-  - {seq: 1, filename: KR6j0637_001.yaml, hash: 'sha256:067288234e1abfe28e070d7495f754081c75f2b90edf2615c8bbfde9b1c1a8f2'}
+  - {seq: 1, filename: KR6j0637_001.yaml, hash: 'sha256:eae67461b1705fdf90343c75c2e866479b9072749ea3e73f9b5e3af9deaceda4'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0637_000.markers.yaml, hash: 'sha256:1898da5757dfb6cf5bc321d256174b9347161c7e164a49b488a6c326faf97e27'}
-  - {seq: 1, role: markers, filename: assets/KR6j0637_001.markers.yaml, hash: 'sha256:bbd0b8a8dd317d38e6f30ee66b95cf54a43a7e9d057e13057d6ae4a10251c9a3'}
+  - {seq: 1, role: markers, filename: assets/KR6j0637_001.markers.yaml, hash: 'sha256:f1c4235a961b7d9c070b9d6a921ead9d4200aa279f837120ca20993a144238f9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 佛說息除賊難陀羅尼經
   type: juan
   level: 1
-hash: sha256:15fe58f8394e2a93ca9aa972670fda6a0dc792204c9b56122f2d1498357f7775
+hash: sha256:c9f3cea522c6a5b370dcb893acd5f8969f30fb4db74067752e8b836da6203e33
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
